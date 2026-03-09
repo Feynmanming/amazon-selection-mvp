@@ -1,0 +1,8 @@
+/data/*.db
+/data/*.db-shm
+/data/*.db-wal
+/.env
+/data/chrome_profiles/
+/data/seller_sprite/
+__pycache__/
+*.pyc

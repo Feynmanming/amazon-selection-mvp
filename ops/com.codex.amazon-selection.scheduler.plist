@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.codex.amazon-selection.scheduler</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/bin/zsh</string>
+      <string>/Users/feynman/Documents/codex/scripts/run_scheduler_cycle.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/feynman/Documents/codex</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>DATABASE_URL</key>
+      <string>sqlite:///./data/amazon_selection.db</string>
+      <key>SCAN_PIPELINE_MODE</key>
+      <string>sample</string>
+      <key>AMAZON_SCAN_MODE</key>
+      <string>sample</string>
+      <key>SELLER_SPRITE_SCAN_MODE</key>
+      <string>sample</string>
+      <key>SELLER_SPRITE_VALIDATION_MODE</key>
+      <string>sample</string>
+      <key>GOOGLE_TRENDS_MODE</key>
+      <string>sample</string>
+    </dict>
+
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/feynman/Documents/codex/data/launchd_scheduler.stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/feynman/Documents/codex/data/launchd_scheduler.stderr.log</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+  </dict>
+</plist>
